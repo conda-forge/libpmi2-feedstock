@@ -1,4 +1,4 @@
-{% set version = "26-11-0-1" %}
+{% set version = "26-11-1-1" %}
 {% set build = 0 %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/SchedMD/slurm/archive/refs/tags/slurm-{{ version }}.tar.gz
-    sha256: 9911aa494aca476d0d7c3b24fca6f5190ee0d2f086f54607c7aaf0e47e73362c
+    sha256: 58b8be61ebe63fb53c64f7b455a90f8d4633441828e14525d11c94225172e2b9
 
 build:
   number: {{ build }}
